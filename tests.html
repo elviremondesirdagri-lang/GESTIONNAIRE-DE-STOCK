@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tests — Gestion commerciale</title>
+  <style>
+    body { font-family: system-ui, "Segoe UI", sans-serif; margin: 24px; color: #191919; }
+    h1 { font-size: 20px; }
+    .sum { font-size: 16px; font-weight: 600; margin: 12px 0; }
+    .ok { color: #0a7d1d; } .ko { color: #b3261e; }
+    li { margin: 3px 0; font-size: 14px; }
+    pre { background: #fdeaea; padding: 6px 10px; white-space: pre-wrap; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <h1>Tests automatiques de la logique métier</h1>
+  <p>Ces tests s'exécutent dans votre navigateur sur une base en mémoire (rien n'est écrit dans Supabase ni dans la démo).</p>
+  <div class="sum" id="sum">Exécution…</div>
+  <ol id="out"></ol>
+
+  <script src="js/core/utils.js"></script>
+  <script src="js/core/tx.js"></script>
+  <script src="js/core/localdb.js"></script>
+  <script src="js/core/supabase.js"></script>
+  <script src="js/core/store.js"></script>
+  <script src="js/logic/stock.js"></script>
+  <script src="js/logic/paiements.js"></script>
+  <script src="js/logic/ventes.js"></script>
+  <script src="js/logic/achats.js"></script>
+  <script src="js/logic/catalogue.js"></script>
+  <script src="js/logic/retours.js"></script>
+  <script src="js/logic/depenses.js"></script>
+  <script src="js/logic/inventaire.js"></script>
+  <script src="js/logic/dashboard.js"></script>
+  <script src="js/logic/anomalies.js"></script>
+  <script src="js/logic/rapports.js"></script>
+  <script src="js/tests/runner.js"></script>
+  <script src="js/tests/tests.js"></script>
+  <script src="js/tests/tests_supabase.js"></script>
+</body>
+</html>

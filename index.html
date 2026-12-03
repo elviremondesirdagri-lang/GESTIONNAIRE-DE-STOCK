@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gestion commerciale</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <aside id="sidebar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">GC</span>
+      <div><strong id="shop-name">Gestion commerciale</strong><small>GESTION COMMERCIALE</small></div>
+    </div>
+    <nav id="menu" aria-label="Menu principal"></nav>
+  </aside>
+
+  <div id="main">
+    <header id="topbar">
+      <button id="burger" class="icon-btn" aria-label="Menu">☰</button>
+      <h1 id="page-title">Tableau de bord</h1>
+      <span id="mode" class="mode"></span>
+      <button id="reload" class="btn sm" title="Recharger les données depuis la base">⟳ Actualiser</button>
+      <button id="logout" class="btn sm" title="Fermer la session sur cet appareil" hidden>Se déconnecter</button>
+    </header>
+    <main id="view"></main>
+  </div>
+
+  <div id="toasts" aria-live="polite"></div>
+  <div id="busy" hidden><div class="spinner"></div><span id="busy-label">Patientez…</span></div>
+
+  <!-- Bibliothèque Supabase (supabase-js 2.120.0, copie locale figée) + configuration du projet -->
+  <script src="js/vendor/supabase.js"></script>
+  <script src="js/config.js"></script>
+  <!-- Noyau -->
+  <script src="js/core/utils.js"></script>
+  <script src="js/core/tx.js"></script>
+  <script src="js/core/localdb.js"></script>
+  <script src="js/core/supabase.js"></script>
+  <script src="js/core/store.js"></script>
+  <!-- Logique métier (fonctions pures) -->
+  <script src="js/logic/stock.js"></script>
+  <script src="js/logic/paiements.js"></script>
+  <script src="js/logic/ventes.js"></script>
+  <script src="js/logic/achats.js"></script>
+  <script src="js/logic/catalogue.js"></script>
+  <script src="js/logic/retours.js"></script>
+  <script src="js/logic/depenses.js"></script>
+  <script src="js/logic/inventaire.js"></script>
+  <script src="js/logic/dashboard.js"></script>
+  <script src="js/logic/anomalies.js"></script>
+  <script src="js/logic/rapports.js"></script>
+  <script src="js/core/demo.js"></script>
+  <!-- Interface -->
+  <script src="js/ui/components.js"></script>
+  <script src="js/ui/charts.js"></script>
+  <script src="js/ui/lignes.js"></script>
+  <script src="js/modules/dashboard.js"></script>
+  <script src="js/modules/ventes.js"></script>
+  <script src="js/modules/achats.js"></script>
+  <script src="js/modules/produits.js"></script>
+  <script src="js/modules/categories.js"></script>
+  <script src="js/modules/tiers.js"></script>
+  <script src="js/modules/paiements.js"></script>
+  <script src="js/modules/stocks.js"></script>
+  <script src="js/modules/parametres.js"></script>
+  <script src="js/modules/depenses.js"></script>
+  <script src="js/modules/retours.js"></script>
+  <script src="js/modules/creances_dettes.js"></script>
+  <script src="js/modules/inventaire.js"></script>
+  <script src="js/modules/rapports.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
